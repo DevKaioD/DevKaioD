@@ -21,4 +21,5 @@ Sou formado no curso de informática pela EEEP Clemente Olintho Távora Arruda. 
 <div style="display: inline-block">
   <img align="center" alt="typescript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
   <img align="center" alt="typescript" src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D" />
+  <img align="center" alt="pyhton" src="https://img.shields.io/badge/Python-00182E?style=for-the-badge&logo=python&logoColor=white" />
 </div>
